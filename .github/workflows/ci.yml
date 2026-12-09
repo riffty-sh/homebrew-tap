@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate-formula:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Ruby Formula Syntax
+        run: ruby -c Formula/riffty.rb
+      - name: Verify LICENSE Present
+        run: test -s LICENSE

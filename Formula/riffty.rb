@@ -35,6 +35,9 @@ class Riffty < Formula
     bin.install "riffty-ab"
     bin.install "riffty_mcp" if File.exist?("riffty_mcp")
     bin.install_symlink "riffty" => "rfft"
+    prefix.install "LICENSE" if File.exist?("LICENSE")
+    prefix.install "NOTICE" if File.exist?("NOTICE")
+    prefix.install "THIRD_PARTY_NOTICES" if File.exist?("THIRD_PARTY_NOTICES")
   end
 
   def caveats
