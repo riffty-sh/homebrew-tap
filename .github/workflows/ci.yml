@@ -9,7 +9,7 @@ jobs:
   validate-formula:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Validate Ruby Formula Syntax
         run: ruby -c Formula/riffty.rb
       - name: Verify LICENSE Present
